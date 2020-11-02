@@ -1,6 +1,7 @@
 **1. Introduction**
 
 1.1 Purpose
+%% The purpose test %%
 
 1.2 Intended Audience
 
