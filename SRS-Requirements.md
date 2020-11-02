@@ -1,4 +1,4 @@
-1. Introduction
+**1. Introduction**
 
 1.1 Purpose
 
@@ -10,13 +10,13 @@
 
 1.5 Definitions and Acronyms 
 
-2. Overall Description
+**2. Overall Description**
 
 2.1 User Needs
 
 2.2 Assumptions and Dependencies
 
-3. System Features and Requirements
+**3. System Features and Requirements**
 
 3.1 Functional Requirements 
 
